@@ -1,6 +1,7 @@
 A backend-focused social media platform built with Java 21 and Spring Boot 3, designed with secure, production-style architecture rather than just basic CRUD operations. The project focuses on real-world backend concerns — authentication, database migrations, file storage, and API documentation — to reflect practices used in production systems.
-Key Highlights:
 
+
+Key Highlights:
 Implemented JWT-based authentication and authorization using Spring Security to protect REST endpoints
 Used Liquibase for version-controlled, repeatable database schema migrations across environments
 Integrated Cloudinary for cloud-based image upload and storage (profile pictures/media)
